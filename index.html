@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crypto Live Tracker</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <h1>🚀 Crypto Live Tracker</h1>
+    <p class="subtitle">Real-time prices • Async powered</p>
+  </header>
+
+  <main class="container">
+
+    <section class="controls">
+      <button id="refreshBtn" class="btn primary">Refresh</button>
+
+      <select id="intervalSelect" class="select">
+        <option value="5000">5 sec</option>
+        <option value="10000">10 sec</option>
+        <option value="30000">30 sec</option>
+      </select>
+    </section>
+
+    <section class="status">
+      <span id="statusText">Idle</span>
+    </section>
+
+    <section class="cards">
+
+      <div class="card">
+        <h2>Bitcoin</h2>
+        <p class="price" id="btcPrice">—</p>
+        <p class="currency">USD</p>
+      </div>
+
+      <div class="card">
+        <h2>Ethereum</h2>
+        <p class="price" id="ethPrice">—</p>
+        <p class="currency">USD</p>
+      </div>
+
+    </section>
+
+    <section class="error" id="errorBox">
+      <!-- error message goes here -->
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>Built with async/await • Vanilla JS</p>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
